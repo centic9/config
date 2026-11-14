@@ -49,7 +49,7 @@ test -L ~/.npmrc && mv ~/.npmrc /tmp/.npmrc.sav
 ln -sf `pwd`/.npmrc ~/
 
 test -L ~/.config/gpsprune.config && mv ~/.config/gpsprune.config /tmp/gpsprune.config.sav
-ln -sf `pwd`/.pruneconfig ~/.config/gpsprune.config
+ln -sf `pwd`/gpsprune.config ~/.config/
 
 mkdir -p ~/.config/autostart
 test -L ~/.config/autostart/KeyboardRefreshRate.desktop && mv ~/.config/autostart/KeyboardRefreshRate.desktop /tmp/KeyboardRefreshRate.desktop
