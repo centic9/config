@@ -1,7 +1,7 @@
 #!/bin/sh
 #
 # This script will replace some local config-files of the current
-# user with symbolic links to the files of tihs project
+# user with symbolic links to the files of this project
 #
 
 set -eu
@@ -48,8 +48,8 @@ ln -sf `pwd`/.mailcap ~/
 test -L ~/.npmrc && mv ~/.npmrc /tmp/.npmrc.sav
 ln -sf `pwd`/.npmrc ~/
 
-test -L ~/.pruneconfig && mv ~/.pruneconfig /tmp/.pruneconfig.sav
-ln -sf `pwd`/.pruneconfig ~/
+test -L ~/.config/gpsprune.config && mv ~/.config/gpsprune.config /tmp/gpsprune.config.sav
+ln -sf `pwd`/.pruneconfig ~/.config/gpsprune.config
 
 mkdir -p ~/.config/autostart
 test -L ~/.config/autostart/KeyboardRefreshRate.desktop && mv ~/.config/autostart/KeyboardRefreshRate.desktop /tmp/KeyboardRefreshRate.desktop
