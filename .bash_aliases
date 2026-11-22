@@ -253,6 +253,8 @@ alias kc='minikube kubectl --'
 alias kubectl='minikube kubectl --'
 alias bcroot='QT_GRAPHICSSYSTEM=native sudo -E bcompare'
 alias p='__podman_func'
+alias kvm-unload="sudo rmmod kvm_intel kvm"
+alias kvm-load="sudo modprobe -a kvm_intel kvm"
 
 # * If on master: gbin branch1 <-- this will show you what's in branch1 and not in master
 # * If on master: gbout branch1 <-- this will show you what's in master that's not in branch 1
