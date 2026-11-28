@@ -67,3 +67,7 @@ ln -sf `pwd`/konsole-Default-DoSt.profile ~/.local/share/konsole/Default-DoSt.pr
 
 test -L ~/.wgetrc && mv ~/.wgetrc /tmp/.wgetrc.sav
 ln -sf `pwd`/.wgetrc ~/
+
+# https://www.enricozini.org/blog/2020/debian/mime-type-associations/
+test -L ~/.config/mimeapps.list && mv ~/.config/mimeapps.list /tmp/mimeapps.list.sav
+ln -sf `pwd`/mimeapps.list ~/.config/

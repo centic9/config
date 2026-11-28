@@ -5,7 +5,7 @@
 #
 #
 # These settings are handled by the config-project,
-# make sure to apply changes there as well
+# make sure to commit changes there
 #
 #
 #
