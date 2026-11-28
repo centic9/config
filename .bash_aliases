@@ -385,6 +385,12 @@ else
     echo "Cannot set keyboard refresh, gsettings not found"
 fi
 
+# On Debian/Mate the gsettings do not have effect, so we also use xset if available
+# to set it
+if [ -e /usr/bin/xset ]; then
+    xset r rate 300 30
+fi
+
 # Try to disable visible bell from popping up or changing things like the konsole taskbar icon
 # See https://www.ibiblio.org/pub/Linux/docs/HOWTO/Visual-Bell for more details
 set bell-style none
