@@ -325,11 +325,12 @@ export DEBFULLNAME="Dominik Stadler (Ubuntu key)"
 export QUILT_PATCHES=debian/patches
 
 # Instruct LibreOffice to use different UI which is much faster
+# requires package libreoffice-kf6 to be installed
 # https://askubuntu.com/questions/1375082/libreoffice-7-2-calc-slow-on-ubuntu-21-10
 # https://ask.libreoffice.org/t/calc-and-writer-ver-7-0-are-extremely-slow/58522/5
 # https://bugs.launchpad.net/ubuntu/+source/libreoffice/+bug/1940836
 # https://wiki.documentfoundation.org/Development/Environment_variables
-export SAL_USE_VCLPLUGIN=qt6
+export SAL_USE_VCLPLUGIN=kf6
 
 # Some dialogs look very bad if GTK_IM_MODULE=xim
 # So let's try to revert to ibus irrespective to what ~/.xinputrc contains
