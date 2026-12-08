@@ -388,7 +388,7 @@ fi
 
 # On Debian/Mate the gsettings do not have effect, so we also use xset if available
 # to set it
-if [ -e /usr/bin/xset ]; then
+if [ -e /usr/bin/xset -a -n "${DISPLAY}" ]; then
     xset r rate 300 30
 fi
 
